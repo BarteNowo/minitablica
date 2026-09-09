@@ -1,0 +1,6 @@
+<h1>Announcements</h1>
+
+{% for announcement in announcements %}
+    <h3>{{ announcement.title }}</h3>
+    <p>{{ announcement.created_at }}</p>
+{% endfor %}

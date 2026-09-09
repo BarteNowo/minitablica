@@ -1,0 +1,15 @@
+<h1>Announcements</h1>
+
+{% for announcement in announcements %}
+    <a href="{% url 'announcement_detail' announcement.id %}">
+        {{ announcement.title }}
+    </a>
+{% endfor %}
+
+<a href="{% url 'announcement_create' %}">
+    <button>Add an Announcement</button>
+</a>
+
+<a href="{% url 'announcement_list' %}">
+    <button>Back To List</button>
+</a>
